@@ -147,7 +147,7 @@ main li,
   gap:12px;
   margin-bottom: 10px;
 }
-.pub .title{font-weight:680; color: var(--link)}
+.pub .title{font-weight:680; color: var(--fg)}
 .pub .title a{text-decoration: none}
 .pub .title a:hover{text-decoration: underline}
 .pub .title a{color: inherit}
