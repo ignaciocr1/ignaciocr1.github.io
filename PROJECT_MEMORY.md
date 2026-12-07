@@ -54,7 +54,8 @@ The design is already functional and responsive, with a simple minimalist presen
 - The site content is real and populated, not a starter shell.
 - The navigation CV link currently points to Dropbox instead of a repo-managed file.
 - The canonical URL and sitemap both target `https://ignaciocr1.github.io/`.
-- Research content includes working papers and one work-in-progress entry.
+- A custom domain is under consideration to replace the `github.io` URL. As of 2026-12-04 `icrespo.com` was unregistered and not yet purchased; `ignaciocrespo.com` and `ignaciocr.com` are taken by other parties.
+- Research content includes working papers (including submitted papers) and work-in-progress entries.
 - Teaching content is grouped under CUNEF Universidad, BSE, and UPF.
 
 ## Current strengths
@@ -103,3 +104,5 @@ As of 2026-06-25, the best next step after documentation cleanup is to improve p
 ## Change log for memory
 
 - 2026-06-25: Created `PROJECT_MEMORY.md` and rewrote `README.md` so repository documentation matches the actual website and current workflow.
+- 2026-12-04: Updated the "Do pockets of equity premium predictability…" working paper (retitled, new abstract, badge changed to "Submitted") and refreshed `sitemap.xml` `lastmod` dates.
+- 2026-12-04: Checked custom-domain options; decision pending, no domain purchased and no `CNAME` file added.
