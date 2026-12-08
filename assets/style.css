@@ -183,9 +183,9 @@ main li,
 .pub .links a,
 .citation summary{
   display:block;
-  color:var(--fg);
+  color:var(--link);
   padding: 3px 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--link);
   border-radius: 0;
   text-decoration: none;
   cursor:pointer;
