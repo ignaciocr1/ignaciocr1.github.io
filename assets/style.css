@@ -41,7 +41,7 @@ body{
   margin:0;
   background:var(--bg);
   color:var(--fg);
-  font: 17px/1.72 var(--serif);
+  font: 18px/1.72 var(--serif);
 }
 
 a{color:var(--fg); text-underline-offset:.18em}
@@ -55,7 +55,7 @@ a:hover{text-decoration-thickness:.14em}
   flex-direction:column;
 }
 .name{
-  font-size: 34px;
+  font-size: 36px;
   font-weight: 600;
   line-height:1.15;
   margin:0;
@@ -73,7 +73,7 @@ a:hover{text-decoration-thickness:.14em}
 }
 .topnav{
   margin: 10px 0 0;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--nav);
 }
 .topnav a{padding: 2px 2px}
@@ -106,14 +106,14 @@ header .tagline{margin-bottom: 18px}
 main{margin-top:10px}
 section{padding:18px 0 10px; scroll-margin-top: 16px}
 h2{
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 600;
   margin: 0 0 10px;
   padding-bottom: 6px;
   border-bottom: 2px solid var(--line);
   color: var(--h2);
 }
-h3{font-size:18px; margin:16px 0 8px; font-weight:600; color: var(--h3)}
+h3{font-size:19px; margin:16px 0 8px; font-weight:600; color: var(--h3)}
 p{margin:0 0 10px}
 p:last-child{margin-bottom:0}
 
@@ -153,7 +153,7 @@ main li,
 .pub .title a{color: inherit}
 .badge{
   --badge-color: var(--submitted);
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--badge-color);
   border: 1px solid var(--badge-color);
   border-radius: 0;
@@ -166,7 +166,7 @@ main li,
 .thesis-note{
   margin: 10px 0 0;
   color: var(--muted);
-  font-size: 13.5px;
+  font-size: 14px;
 }
 .pub .meta{color:var(--muted)}
 .pub-head + .meta{margin-top: 2px}
@@ -178,7 +178,7 @@ main li,
   flex-wrap:wrap;
   gap:8px;
   margin-top:12px;
-  font-size:13.5px;
+  font-size:14px;
 }
 .pub .links a,
 .citation summary{
@@ -221,7 +221,7 @@ main li,
   clear:both;
   margin:8px 0 0;
   overflow:auto;
-  font:12px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font:12.5px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   white-space:pre;
 }
 .details{margin-top:10px}
@@ -230,14 +230,14 @@ main li,
 .details .abstract{font-style: normal !important; color: var(--fg)}
 .details .talks{
   color: var(--muted);
-  font-size: 13.5px;
+  font-size: 14px;
   margin-top: 14px;
 }
 .details .presentation-list{
   margin:14px 0 0;
   padding-left:20px;
   color:var(--muted);
-  font-size:13.5px;
+  font-size:14px;
 }
 .details .presentation-list li{margin:5px 0}
 .details .talks-label{
@@ -261,6 +261,6 @@ main li,
   margin:12px 0;
 }
 .teach-course{font-weight:650}
-.teach-meta{color:var(--muted); font-size: 13.5px; margin-top: 2px}
+.teach-meta{color:var(--muted); font-size: 14px; margin-top: 2px}
 
-footer{border-top:1px solid var(--line); margin-top:22px; padding-top:14px; color:var(--muted); font-size:14px}
+footer{border-top:1px solid var(--line); margin-top:22px; padding-top:14px; color:var(--muted); font-size:15px}
